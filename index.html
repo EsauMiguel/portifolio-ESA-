@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>portifolio alle</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaú Mateus | Desenvolvedor Web & Integrador de IA</title>
+    <meta name="description" content="Portfólio de Isaú Mateus - Desenvolvedor Web Front-End especializado em integração de IA, React, Next.js e soluções criativas.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+    <!-- Background Animado -->
+    <div class="bg-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navegação -->
+    <nav class="glass-nav" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">Esaú<span class="accent">.dev</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Início</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                <li><a href="#projects" class="nav-link">Projetos</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu mobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#skills">Habilidades</a></li>
+            <li><a href="#projects">Projetos</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Disponível para freelancing
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">Desenvolvedor</span>
+                <span class="title-line highlight">Web & IA</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Criando soluções digitais inteligentes com foco em performance, 
+                UX e integração de tecnologias modernas.
+            </p>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="4">4</span>
+                    <span class="stat-label">Projetos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">1 á 4</span>
+                    <span class="stat-label">Idiomas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="300">suficiente</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Modelos IA</span>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <span>Ver Projetos</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contato</span>
+                </a>
+            </div>
+
+            <div class="hero-tech">
+                <span class="tech-label">Tech Stack:</span>
+                <div class="tech-icons">
+                    <i class="fab fa-react" title="React"></i>
+                    <i class="fab fa-js" title="JavaScript"></i>
+                    <i class="fab fa-html5" title="HTML5"></i>
+                    <i class="fab fa-css3-alt" title="CSS3"></i>
+                    <i class="fab fa-git-alt" title="Git"></i>
+                    <i class="fas fa-robot" title="IA/ML"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="code-window glass-card">
+                <div class="window-header">
+                    <div class="window-dot red"></div>
+                    <div class="window-dot yellow"></div>
+                    <div class="window-dot green"></div>
+                    <span class="window-title">isaú.dev</span>
+                </div>
+                <div class="window-content">
+                    <pre><code><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">nome</span>: <span class="code-string">"Isaú Mateus"</span>,
+  <span class="code-property">especialidade</span>: <span class="code-string">"Frontend & IA"</span>,
+  <span class="code-property">paixao</span>: <span class="code-string">"Resolver problemas"</span>,
+  <span class="code-property">idiomas</span>: [<span class="code-string">"PT"</span>, <span class="code-string">"EN"</span>, <span class="code-string">"FR"</span>, 
+           <span class="code-string">"ES"</span>, <span class="code-string">"IT"</span>],
+  <span class="code-property">disponivel</span>: <span class="code-boolean">true</span>
+};</code></pre>
+                </div>
+            </div>
+            
+            <div class="floating-card card-1 glass-card-sm">
+                <i class="fas fa-brain"></i>
+                <span>IA Integrada</span>
+            </div>
+            <div class="floating-card card-2 glass-card-sm">
+                <i class="fas fa-code"></i>
+                <span>Clean Code</span>
+            </div>
+            <div class="floating-card card-3 glass-card-sm">
+                <i class="fas fa-mobile-alt"></i>
+                <span>Responsive</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sobre Mim</span>
+                <h2 class="section-title">Quem sou eu</h2>
+                <p class="section-subtitle">Conheça minha trajetória e paixão por tecnologia</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper glass-card">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                            <span>Sua foto aqui</span>
+                        </div>
+                    </div>
+                    <div class="experience-badge glass-card-sm">
+                        <span class="exp-number">+3</span>
+                        <span class="exp-text">Anos de<br>Experiência</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text glass-card">
+                        <h3>Desenvolvedor apaixonado por resolver problemas complexos</h3>
+                        <p>
+                            Sou um desenvolvedor web focado em criar soluções elegantes, funcionais e eficientes. 
+                            Tenho experiência tanto em projetos individuais quanto em freelancing com clientes reais, 
+                            criando desde plataformas digitais até ferramentas inteligentes baseadas em IA.
+                        </p>
+                        <p>
+                            Minhas soluções focam sempre em <strong>experiência do usuário (UX)</strong>, 
+                            <strong>performance de código</strong>, <strong>design responsivo</strong> e 
+                            <strong>tecnologia alinhada às necessidades do mercado atual</strong>.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item glass-card-sm">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Projetos com foco em usuário e performance</span>
+                        </div>
+                        <div class="highlight-item glass-card-sm">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Integração com APIs e tecnologias modernas</span>
+                        </div>
+                        <div class="highlight-item glass-card-sm">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Soluções escaláveis e responsivas</span>
+                        </div>
+                        <div class="highlight-item glass-card-sm">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Experiência com freelancing e entregas profissionais</span>
+                        </div>
+                    </div>
+
+                    <div class="languages-section">
+                        <h4>Idiomas</h4>
+                        <div class="languages-grid">
+                            <div class="language-item">
+                                <span class="lang-flag">🇵🇹</span>
+                                <span class="lang-name">Português</span>
+                                <span class="lang-level">Nativo</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="lang-flag">🇬🇧</span>
+                                <span class="lang-name">Inglês</span>
+                                <span class="lang-level">Avançado</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="lang-flag">🇫🇷</span>
+                                <span class="lang-name">Francês</span>
+                                <span class="lang-level">Avançado</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="lang-flag">🇪🇸</span>
+                                <span class="lang-name">Espanhol</span>
+                                <span class="lang-level">Avançado</span>
+                            </div>
+                            <div class="language-item">
+                                <span class="lang-flag">🇮🇹</span>
+                                <span class="lang-name">Italiano</span>
+                                <span class="lang-level">Avançado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section-padding" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Habilidades</span>
+                <h2 class="section-title">Tech Stack</h2>
+                <p class="section-subtitle">Tecnologias e ferramentas que domino</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category glass-card">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item" data-level="95">
+                            <span class="skill-name">HTML5 & CSS3</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="90">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <span class="skill-name">TypeScript</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="88">
+                            <span class="skill-name">React.js</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="82">
+                            <span class="skill-name">Next.js</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="90">
+                            <span class="skill-name">TailwindCSS</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Tools -->
+                <div class="skill-category glass-card">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Backend & Ferramentas</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">APIs REST</span>
+                        <span class="skill-tag">JSON</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">SEO Básico</span>
+                        <span class="skill-tag">UX/UI Design</span>
+                        <span class="skill-tag">Otimização de Performance</span>
+                    </div>
+                </div>
+
+                <!-- Inteligência Artificial -->
+                <div class="skill-category glass-card featured">
+                    <div class="skill-header">
+                        <div class="skill-icon ai-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Inteligência Artificial</h3>
+                        <span class="featured-badge">Destaque</span>
+                    </div>
+                    <div class="ai-features">
+                        <div class="ai-item">
+                            <i class="fas fa-robot"></i>
+                            <span>IA Multi-modelo (300+)</span>
+                        </div>
+                        <div class="ai-item">
+                            <i class="fas fa-comments"></i>
+                            <span>APIs de Linguagem Natural</span>
+                        </div>
+                        <div class="ai-item">
+                            <i class="fas fa-magic"></i>
+                            <span>Processamento de Prompts</span>
+                        </div>
+                        <div class="ai-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>Integração SaaS</span>
+                        </div>
+                    </div>
+                    <div class="ai-platforms">
+                        <span class="platform-tag">OpenAI GPT</span>
+                        <span class="platform-tag">Google Gemini</span>
+                        <span class="platform-tag">DeepMind</span>
+                        <span class="platform-tag">+300 modelos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfólio</span>
+                <h2 class="section-title">Projetos em Destaque</h2>
+                <p class="section-subtitle">Soluções reais que desenvolvi</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Projeto 1: Dream Hosting -->
+                <article class="project-card glass-card">
+                    <div class="project-image">
+                        <div class="project-placeholder hosting-bg">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://dreamactivos-byte.github.io/Dreamhostig-/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Visitar Site
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Hospedagem</span>
+                            <span class="project-tag">Infraestrutura</span>
+                        </div>
+                        <h3 class="project-title">Dream Hosting</h3>
+                        <p class="project-description">
+                            Plataforma de hospedagem de sites simples e básicos com critérios de validação 
+                            para garantir performance e estabilidade. Ideal para sites institucionais e landing pages.
+                        </p>
+                        <div class="project-tech">
+                            <span>Validações Técnicas</span>
+                            <span>UX/UI</span>
+                            <span>Performance</span>
+                        </div>
+                        <a href="https://dreamactivos-byte.github.io/Dreamhostig-/" target="_blank" class="project-btn">
+                            Ver Projeto <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Projeto 2: Kakoi Bet -->
+                <article class="project-card glass-card">
+                    <div class="project-image">
+                        <div class="project-placeholder bet-bg">
+                            <i class="fas fa-dice"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://dreamactivos-byte.github.io/Kakoi-bet/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Visitar Site
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Entretenimento</span>
+                            <span class="project-tag">Interatividade</span>
+                        </div>
+                        <h3 class="project-title">Kakoi Bet</h3>
+                        <p class="project-description">
+                            Portal de entretenimento com apostas e elementos interativos. 
+                            Foco em usabilidade intuitiva, design atrativo e interfaces responsivas para públicos amplos.
+                        </p>
+                        <div class="project-tech">
+                            <span>Design Visual</span>
+                            <span>Interação</span>
+                            <span>Frontend</span>
+                        </div>
+                        <a href="https://dreamactivos-byte.github.io/Kakoi-bet/" target="_blank" class="project-btn">
+                            Ver Projeto <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Projeto 3: IA55 -->
+                <article class="project-card glass-card featured-project">
+                    <div class="project-badge">Destaque IA</div>
+                    <div class="project-image">
+                        <div class="project-placeholder ia-bg">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://dreamactivos-byte.github.io/IA55/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Visitar Site
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag highlight">Inteligência Artificial</span>
+                            <span class="project-tag">Automação</span>
+                        </div>
+                        <h3 class="project-title">IA55</h3>
+                        <p class="project-description">
+                            Plataforma de IA avançada conectada a 300+ modelos de linguagem (GPT, Gemini, DeepMind). 
+                            Automatiza tarefas complexas e fornece suporte inteligente para programação e criatividade.
+                        </p>
+                        <div class="project-tech">
+                            <span>Integração API</span>
+                            <span>Multi-modelo</span>
+                            <span>Automação</span>
+                            <span>SaaS</span>
+                        </div>
+                        <a href="https://dreamactivos-byte.github.io/IA55/" target="_blank" class="project-btn primary">
+                            Explorar IA <i class="fas fa-robot"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Projeto 4: ResolvePro -->
+                <article class="project-card glass-card">
+                    <div class="project-image">
+                        <div class="project-placeholder resolve-bg">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://esaumiguel.github.io/RESOLVEDOR-DE-PROBLEMAS/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                Visitar Site
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Utilitário</span>
+                            <span class="project-tag">Educação</span>
+                        </div>
+                        <h3 class="project-title">ResolvePro</h3>
+                        <p class="project-description">
+                            Ferramenta web interativa que combina calculadora, conversores e desafios lógicos. 
+                            Interface moderna e fluída para resolver expressões matemáticas em tempo real.
+                        </p>
+                        <div class="project-tech">
+                            <span>Lógica</span>
+                            <span>Manipulação de Dados</span>
+                            <span>Design Responsivo</span>
+                        </div>
+                        <a href="https://esaumiguel.github.io/RESOLVEDOR-DE-PROBLEMAS/" target="_blank" class="project-btn">
+                            Ver Projeto <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="projects-cta glass-card-sm">
+                <i class="fas fa-lightbulb"></i>
+                <p>Tem um projeto em mente? Vamos conversar!</p>
+                <a href="#contact" class="btn btn-primary">Iniciar Conversa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contato</span>
+                <h2 class="section-title">Vamos Trabalhar Juntos</h2>
+                <p class="section-subtitle">Pronto para transformar sua ideia em realidade</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info glass-card">
+                    <h3>Informações de Contato</h3>
+                    <p>Estou disponível para freelancing, projetos pontuais ou oportunidades de colaboração.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:contato@isaumateus.dev" class="contact-value">contato@isaumateus.dev</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Localização</span>
+                                <span class="contact-value">Disponível Remoto</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Disponibilidade</span>
+                                <span class="contact-value">Freelance & Projetos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Seu nome" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder=" esaúmateus@gmail.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Assunto</label>
+                        <select id="subject" name="subject" class="form-input" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="freelance">Projeto Freelance</option>
+                            <option value="job">Oportunidade de Trabalho</option>
+                            <option value="collab">Colaboração</option>
+                            <option value="other">Outro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" class="form-input form-textarea" placeholder="Conte-me sobre seu projeto..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Enviar Mensagem</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">&lt;/&gt;</span>
+                    <span>Isaú Mateus</span>
+                </div>
+                <p class="footer-text">Desenvolvido com ❤️ e muito ☕</p>
+                <p class="footer-copy">&copy; 2024 Isaú Mateus. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
